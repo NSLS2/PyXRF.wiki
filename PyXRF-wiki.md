@@ -1,6 +1,3 @@
-Welcome to the PyXRF wiki!
-
-PyXRF
 PyXRF is a python-based sophisticated fluorescence analysis package for fitting and visualizing X-ray fluorescence data. This package contains a high-level fitting engine, comprehensive command-line/GUI design, rigorous physics calculation and a powerful visualization interface. PyXRF offers some of the unique features as follows.
 
 Automatic elements finding: Users do not need to spend extra time selecting elements manually.
